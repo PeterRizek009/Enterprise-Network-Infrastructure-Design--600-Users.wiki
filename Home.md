@@ -58,4 +58,6 @@ The following pages describe the infrastructure design step by step:
 
 ## Network Diagram
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b996dc4b-4f72-45e3-9580-55653f8748db" />
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e3d71b5f-120d-4d09-bf8c-cde217de34ca" />
+
