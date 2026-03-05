@@ -1,14 +1,14 @@
-# # VLAN Segmentation
+ # VLAN Segmentation
 
 Virtual LANs (VLANs) are used to segment the network into logical groups.
 
-## ## Benefits
+ ## Benefits
 
 Improved security
 Reduced broadcast traffic
 Better network organization
 
-### ## VLAN Structure
+###  VLAN Structure
 
 VLAN 10 – HR
 VLAN 20 – Finance
