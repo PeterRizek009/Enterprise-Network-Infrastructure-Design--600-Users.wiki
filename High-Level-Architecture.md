@@ -13,7 +13,7 @@ Access Points / Wired Devices / Cameras
 
 The network follows a hierarchical design:
 
-Core Layer
-Access Layer
-Wireless Layer
-Security Layer
+* Core Layer
+* Access Layer
+* Wireless Layer
+* Security Layer
