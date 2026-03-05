@@ -1,8 +1,5 @@
 # **# Core Network Design**
-***
 
-
-***
 
 The core layer is responsible for high-speed routing and network segmentation.
 
