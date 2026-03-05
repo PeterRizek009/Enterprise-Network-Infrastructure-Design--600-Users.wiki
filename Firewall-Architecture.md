@@ -1,10 +1,12 @@
-``**Firewall Architecture**``
+**Firewall Architecture**
 
 ***
 
 The FortiGate firewall serves as the primary security gateway for the network.
 
 **Functions**
+***
+
 
 Network Address Translation (NAT)
 Traffic inspection
